@@ -10,7 +10,7 @@ The number of panels and sectors at the UE and gNB sides, respectively, are cont
 
 Another setting is `DirectBeam` which is controlled by: <br />
 `Config::SetDefault ("ns3::MmWave3gppChannel::DirectBeam", BooleanValue(true));`
-* if enabled, it permits to create the beam in the exact direction of receiver node, Thus, beams of the transmitter and receiver are perfectly aligned; <br />
+* if enabled, it permits to create the beam in the exact direction of receiver node. Thus, beams of the transmitter and receiver are perfectly aligned; <br />
 * otherwise, the beamforming vectors are optimally computed. Thus, it is assumed to have a complete knowledge of the channel matrix.
 
 Finally, is it possible to simulate two different radiation patterns by setting the following variable: <br />
